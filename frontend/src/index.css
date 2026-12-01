@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #0b1020;
+    color: #f8fafc;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+.glass-card {
+  background: linear-gradient(145deg, rgba(23, 32, 51, 0.88), rgba(17, 24, 39, 0.82));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.45);
+}
+
+.glass-card-hover {
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.glass-card-hover:hover {
+  border-color: rgba(139, 92, 246, 0.35);
+  box-shadow: 0 14px 36px rgba(139, 92, 246, 0.12), 0 8px 24px rgba(2, 6, 23, 0.55);
+}
+
+.ambient-bg {
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(139, 92, 246, 0.11), transparent 36%),
+    radial-gradient(circle at 85% 12%, rgba(34, 211, 238, 0.08), transparent 34%),
+    radial-gradient(circle at 50% 90%, rgba(16, 185, 129, 0.05), transparent 40%);
+}
+
+/* Custom sleek range slider */
+input[type='range'].salesiq-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(148, 163, 184, 0.22);
+  outline: none;
+}
+
+input[type='range'].salesiq-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #8b5cf6, #22d3ee);
+  border: 2px solid #f8fafc;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(139, 92, 246, 0.55);
+  transition: transform 150ms ease;
+}
+
+input[type='range'].salesiq-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b1020;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 246, 0.45);
+}
